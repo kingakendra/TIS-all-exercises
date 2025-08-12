@@ -1,0 +1,8 @@
+services:
+  product-catalog:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: product-catalog-container
+    ports:
+      - "8081:9090"

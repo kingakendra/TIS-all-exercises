@@ -1,0 +1,13 @@
+
+.idea/
+*.iml
+*.log
+.git/
+build/tmp/
+build/reports/
+build/classes/
+build/generated/
+build/resources/
+build/test-results/
+
+
